@@ -1,0 +1,259 @@
+[codecarbon INFO @ 14:11:11] offline tracker init
+[codecarbon WARNING @ 14:11:11] Multiple instances of codecarbon are allowed to run at the same time.
+Run started: 2026-12-19T14:11:09 | QUICK mode: False
+Python 3.13.18 | Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39
+CPU cores: 2 | torch threads: 2 | CUDA: False
+  numpy        2.5.5
+  pandas       2.3.3
+  sklearn      1.10.0
+  torch        2.16.0+cu132
+  sdv          2.2.0
+  anonymeter   ?
+  codecarbon   3.3.3
+  matplotlib   3.11.2
+  seaborn      0.13.2
+  snsynth      1.0.8
+{
+ "seeds_large": [
+  0,
+  1,
+  2
+ ],
+ "seeds_small": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "ctgan_epochs": 300,
+ "tvae_epochs": 300,
+ "ddpm_steps": 5000,
+ "mst_eps_main": 1.0,
+ "dp_eps_grid": [
+  0.1,
+  0.3,
+  1.0,
+  3.0,
+  10.0,
+  100.0
+ ],
+ "kanon_k_main": 10,
+ "anon_attacks": 500,
+ "n_cap_train": 5000
+}
+adult   adult-all.csv                    5.28 MB  sha256=21e0ea2f925a0033…
+german  german.csv                       0.08 MB  sha256=ec12a88b9fc14d74…
+pima    pima-indians-diabetes.csv        0.02 MB  sha256=6bfe5d0f379d17a0…
+fraud   creditcard.csv.zip              68.79 MB  sha256=f38f37b473fc157f…
+9 release mechanisms registered: Identity, Independent, GaussianCopula, CART, CTGAN, TVAE, DDPM, MST (ε=1), k-anon (k=10)
+Evaluation suite ready.
+[  1/144] Adult  s0 Identity        util=1.000 MIA-AUC=0.976 TPR@1%=0.205 DCR=0.974 | gen 0s, total 16s
+[  2/144] Adult  s0 Independent     util=0.457 MIA-AUC=0.506 TPR@1%=0.013 DCR=0.501 | gen 0s, total 12s
+[  3/144] Adult  s0 GaussianCopula  util=0.862 MIA-AUC=0.510 TPR@1%=0.014 DCR=0.515 | gen 1s, total 13s
+[  4/144] Adult  s0 CART            util=0.987 MIA-AUC=0.593 TPR@1%=0.037 DCR=0.691 | gen 0s, total 12s
+[  5/144] Adult  s0 CTGAN           util=0.929 MIA-AUC=0.513 TPR@1%=0.012 DCR=0.519 | gen 164s, total 175s
+[  6/144] Adult  s0 TVAE            util=0.963 MIA-AUC=0.511 TPR@1%=0.012 DCR=0.520 | gen 32s, total 48s
+[  7/144] Adult  s0 DDPM            util=0.942 MIA-AUC=0.517 TPR@1%=0.013 DCR=0.513 | gen 346s, total 358s
+[  8/144] Adult  s0 MST (ε=1)       util=0.792 MIA-AUC=0.506 TPR@1%=0.012 DCR=0.520 | gen 44s, total 56s
+[  9/144] Adult  s0 k-anon (k=10)   util=0.996 MIA-AUC=0.741 TPR@1%=0.083 DCR=0.854 | gen 2s, total 16s
+[ 10/144] Adult  s1 Identity        util=1.000 MIA-AUC=0.972 TPR@1%=0.179 DCR=0.972 | gen 0s, total 12s
+[ 11/144] Adult  s1 Independent     util=0.481 MIA-AUC=0.509 TPR@1%=0.010 DCR=0.501 | gen 0s, total 12s
+[ 12/144] Adult  s1 GaussianCopula  util=0.804 MIA-AUC=0.505 TPR@1%=0.011 DCR=0.508 | gen 1s, total 13s
+[ 13/144] Adult  s1 CART            util=0.988 MIA-AUC=0.594 TPR@1%=0.030 DCR=0.680 | gen 0s, total 12s
+[ 14/144] Adult  s1 CTGAN           util=0.954 MIA-AUC=0.506 TPR@1%=0.009 DCR=0.496 | gen 150s, total 162s
+Run started: 2026-12-19T16:09:08 | QUICK mode: False
+Python 3.13.18 | Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39
+CPU cores: 2 | torch threads: 2 | CUDA: False
+  numpy        2.5.5
+  pandas       2.3.3
+  sklearn      1.10.0
+  torch        2.16.0+cu132
+  sdv          2.2.0
+  anonymeter   ?
+  codecarbon   3.3.3
+  matplotlib   3.11.2
+  seaborn      0.13.2
+  snsynth      1.0.8
+{
+ "seeds_large": [
+  0,
+  1,
+  2
+ ],
+ "seeds_small": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "ctgan_epochs": 300,
+ "tvae_epochs": 300,
+ "ddpm_steps": 5000,
+ "mst_eps_main": 1.0,
+ "dp_eps_grid": [
+  0.1,
+  0.3,
+  1.0,
+  3.0,
+  10.0,
+  100.0
+ ],
+ "kanon_k_main": 10,
+ "anon_attacks": 500,
+ "n_cap_train": 5000
+}
+adult   adult-all.csv                    5.28 MB  sha256=21e0ea2f925a0033…
+german  german.csv                       0.08 MB  sha256=ec12a88b9fc14d74…
+pima    pima-indians-diabetes.csv        0.02 MB  sha256=6bfe5d0f379d17a0…
+fraud   creditcard.csv.zip              68.79 MB  sha256=f38f37b473fc157f…
+9 release mechanisms registered: Identity, Independent, GaussianCopula, CART, CTGAN, TVAE, DDPM, MST (ε=1), k-anon (k=10)
+Evaluation suite ready.
+[  1/144] Adult  s0 Identity        (from checkpoint)
+[  2/144] Adult  s0 Independent     (from checkpoint)
+[  3/144] Adult  s0 GaussianCopula  (from checkpoint)
+[  4/144] Adult  s0 CART            (from checkpoint)
+[  5/144] Adult  s0 CTGAN           (from checkpoint)
+[  6/144] Adult  s0 TVAE            (from checkpoint)
+[  7/144] Adult  s0 DDPM            (from checkpoint)
+[  8/144] Adult  s0 MST (ε=1)       (from checkpoint)
+[  9/144] Adult  s0 k-anon (k=10)   (from checkpoint)
+[ 10/144] Adult  s1 Identity        (from checkpoint)
+[ 11/144] Adult  s1 Independent     (from checkpoint)
+[ 12/144] Adult  s1 GaussianCopula  (from checkpoint)
+[ 13/144] Adult  s1 CART            (from checkpoint)
+[ 14/144] Adult  s1 CTGAN           (from checkpoint)
+[codecarbon INFO @ 16:09:11] offline tracker init
+[codecarbon WARNING @ 16:09:11] Multiple instances of codecarbon are allowed to run at the same time.
+[ 15/144] Adult  s1 TVAE            util=0.962 MIA-AUC=0.520 TPR@1%=0.013 DCR=0.516 | gen 51s, total 83s
+[ 16/144] Adult  s1 DDPM            util=0.909 MIA-AUC=0.514 TPR@1%=0.015 DCR=0.500 | gen 429s, total 441s
+[ 17/144] Adult  s1 MST (ε=1)       util=0.850 MIA-AUC=0.503 TPR@1%=0.012 DCR=0.509 | gen 40s, total 52s
+[ 18/144] Adult  s1 k-anon (k=10)   util=0.995 MIA-AUC=0.732 TPR@1%=0.074 DCR=0.855 | gen 2s, total 16s
+[ 19/144] Adult  s2 Identity        util=1.000 MIA-AUC=0.977 TPR@1%=0.216 DCR=0.974 | gen 0s, total 12s
+[ 20/144] Adult  s2 Independent     util=0.513 MIA-AUC=0.504 TPR@1%=0.011 DCR=0.486 | gen 0s, total 12s
+[ 21/144] Adult  s2 GaussianCopula  util=0.772 MIA-AUC=0.502 TPR@1%=0.012 DCR=0.510 | gen 2s, total 14s
+[ 22/144] Adult  s2 CART            util=0.988 MIA-AUC=0.589 TPR@1%=0.032 DCR=0.668 | gen 0s, total 13s
+[ 23/144] Adult  s2 CTGAN           util=0.914 MIA-AUC=0.511 TPR@1%=0.013 DCR=0.516 | gen 869s, total 880s
+[ 24/144] Adult  s2 TVAE            util=0.959 MIA-AUC=0.510 TPR@1%=0.013 DCR=0.489 | gen 32s, total 49s
+[ 25/144] Adult  s2 DDPM            util=0.938 MIA-AUC=0.504 TPR@1%=0.012 DCR=0.504 | gen 128s, total 141s
+[ 26/144] Adult  s2 MST (ε=1)       util=0.764 MIA-AUC=0.505 TPR@1%=0.012 DCR=0.520 | gen 40s, total 52s
+[ 27/144] Adult  s2 k-anon (k=10)   util=0.993 MIA-AUC=0.741 TPR@1%=0.089 DCR=0.868 | gen 2s, total 15s
+[ 28/144] German s0 Identity        util=1.000 MIA-AUC=1.000 TPR@1%=1.000 DCR=1.000 | gen 0s, total 4s
+[ 29/144] German s0 Independent     util=0.667 MIA-AUC=0.533 TPR@1%=0.022 DCR=0.515 | gen 0s, total 5s
+[ 30/144] German s0 GaussianCopula  util=0.814 MIA-AUC=0.546 TPR@1%=0.020 DCR=0.522 | gen 1s, total 5s
+[ 31/144] German s0 CART            util=0.959 MIA-AUC=0.618 TPR@1%=0.040 DCR=0.627 | gen 0s, total 5s
+[ 32/144] German s0 CTGAN           util=0.694 MIA-AUC=0.519 TPR@1%=0.022 DCR=0.512 | gen 14s, total 18s
+[ 33/144] German s0 TVAE            util=0.867 MIA-AUC=0.540 TPR@1%=0.020 DCR=0.723 | gen 3s, total 10s
+[ 34/144] German s0 DDPM            util=0.823 MIA-AUC=0.554 TPR@1%=0.052 DCR=0.323 | gen 98s, total 103s
+[ 35/144] German s0 MST (ε=1)       util=0.544 MIA-AUC=0.505 TPR@1%=0.020 DCR=0.525 | gen 38s, total 43s
+[ 36/144] German s0 k-anon (k=10)   util=0.980 MIA-AUC=0.973 TPR@1%=0.807 DCR=0.983 | gen 0s, total 5s
+[ 37/144] German s1 Identity        util=1.000 MIA-AUC=1.000 TPR@1%=1.000 DCR=1.000 | gen 0s, total 5s
+[ 38/144] German s1 Independent     util=0.776 MIA-AUC=0.555 TPR@1%=0.025 DCR=0.485 | gen 0s, total 4s
+[ 39/144] German s1 GaussianCopula  util=0.752 MIA-AUC=0.539 TPR@1%=0.018 DCR=0.517 | gen 1s, total 5s
+[ 40/144] German s1 CART            util=0.980 MIA-AUC=0.590 TPR@1%=0.037 DCR=0.610 | gen 0s, total 5s
+[ 41/144] German s1 CTGAN           util=0.687 MIA-AUC=0.521 TPR@1%=0.030 DCR=0.475 | gen 14s, total 19s
+[ 42/144] German s1 TVAE            util=0.805 MIA-AUC=0.502 TPR@1%=0.010 DCR=0.472 | gen 4s, total 11s
+[ 43/144] German s1 DDPM            util=0.932 MIA-AUC=0.545 TPR@1%=0.030 DCR=0.357 | gen 99s, total 104s
+[ 44/144] German s1 MST (ε=1)       util=0.672 MIA-AUC=0.511 TPR@1%=0.015 DCR=0.422 | gen 35s, total 43s
+[ 45/144] German s1 k-anon (k=10)   util=1.000 MIA-AUC=0.965 TPR@1%=0.525 DCR=0.990 | gen 0s, total 5s
+[ 46/144] German s2 Identity        util=1.000 MIA-AUC=1.000 TPR@1%=1.000 DCR=1.000 | gen 0s, total 4s
+[ 47/144] German s2 Independent     util=0.724 MIA-AUC=0.544 TPR@1%=0.020 DCR=0.520 | gen 0s, total 4s
+[ 48/144] German s2 GaussianCopula  util=0.791 MIA-AUC=0.533 TPR@1%=0.018 DCR=0.495 | gen 1s, total 5s
+[ 49/144] German s2 CART            util=0.906 MIA-AUC=0.629 TPR@1%=0.050 DCR=0.613 | gen 0s, total 5s
+[ 50/144] German s2 CTGAN           util=0.685 MIA-AUC=0.522 TPR@1%=0.028 DCR=0.502 | gen 15s, total 19s
+[ 51/144] German s2 TVAE            util=0.661 MIA-AUC=0.533 TPR@1%=0.007 DCR=0.472 | gen 3s, total 10s
+[ 52/144] German s2 DDPM            util=0.854 MIA-AUC=0.553 TPR@1%=0.072 DCR=0.690 | gen 99s, total 103s
+[ 53/144] German s2 MST (ε=1)       util=0.592 MIA-AUC=0.544 TPR@1%=0.020 DCR=0.562 | gen 38s, total 43s
+[ 54/144] German s2 k-anon (k=10)   util=0.994 MIA-AUC=0.968 TPR@1%=0.713 DCR=0.985 | gen 0s, total 5s
+[ 55/144] German s3 Identity        util=1.000 MIA-AUC=1.000 TPR@1%=1.000 DCR=1.000 | gen 0s, total 4s
+[ 56/144] German s3 Independent     util=0.442 MIA-AUC=0.546 TPR@1%=0.015 DCR=0.495 | gen 0s, total 4s
+[ 57/144] German s3 GaussianCopula  util=0.840 MIA-AUC=0.530 TPR@1%=0.018 DCR=0.525 | gen 1s, total 5s
+[ 58/144] German s3 CART            util=0.864 MIA-AUC=0.610 TPR@1%=0.040 DCR=0.613 | gen 0s, total 5s
+[ 59/144] German s3 CTGAN           util=0.531 MIA-AUC=0.527 TPR@1%=0.018 DCR=0.522 | gen 14s, total 19s
+[ 60/144] German s3 TVAE            util=0.634 MIA-AUC=0.512 TPR@1%=0.015 DCR=0.333 | gen 3s, total 10s
+[ 61/144] German s3 DDPM            util=0.959 MIA-AUC=0.558 TPR@1%=0.062 DCR=0.393 | gen 109s, total 114s
+[ 62/144] German s3 MST (ε=1)       util=0.527 MIA-AUC=0.497 TPR@1%=0.020 DCR=0.593 | gen 39s, total 45s
+[ 63/144] German s3 k-anon (k=10)   util=0.980 MIA-AUC=0.966 TPR@1%=0.520 DCR=0.993 | gen 0s, total 5s
+[ 64/144] German s4 Identity        util=1.000 MIA-AUC=1.000 TPR@1%=1.000 DCR=1.000 | gen 0s, total 5s
+[ 65/144] German s4 Independent     util=0.731 MIA-AUC=0.536 TPR@1%=0.010 DCR=0.530 | gen 0s, total 5s
+[ 66/144] German s4 GaussianCopula  util=0.771 MIA-AUC=0.540 TPR@1%=0.013 DCR=0.512 | gen 1s, total 5s
+[ 67/144] German s4 CART            util=0.981 MIA-AUC=0.642 TPR@1%=0.030 DCR=0.635 | gen 0s, total 5s
+[ 68/144] German s4 CTGAN           util=0.687 MIA-AUC=0.516 TPR@1%=0.020 DCR=0.515 | gen 15s, total 20s
+[ 69/144] German s4 TVAE            util=0.926 MIA-AUC=0.496 TPR@1%=0.020 DCR=0.715 | gen 4s, total 11s
+[ 70/144] German s4 DDPM            util=0.935 MIA-AUC=0.536 TPR@1%=0.033 DCR=0.677 | gen 100s, total 105s
+[ 71/144] German s4 MST (ε=1)       util=0.675 MIA-AUC=0.520 TPR@1%=0.015 DCR=0.568 | gen 40s, total 45s
+[ 72/144] German s4 k-anon (k=10)   util=1.009 MIA-AUC=0.963 TPR@1%=0.537 DCR=0.985 | gen 0s, total 5s
+[ 73/144] Fraud  s0 Identity        util=1.000 MIA-AUC=0.998 TPR@1%=1.000 DCR=0.998 | gen 0s, total 9s
+[ 74/144] Fraud  s0 Independent     util=0.841 MIA-AUC=0.515 TPR@1%=0.016 DCR=0.518 | gen 0s, total 10s
+[ 75/144] Fraud  s0 GaussianCopula  util=0.844 MIA-AUC=0.507 TPR@1%=0.013 DCR=0.527 | gen 3s, total 14s
+[ 76/144] Fraud  s0 CART            util=0.983 MIA-AUC=0.560 TPR@1%=0.018 DCR=0.560 | gen 2s, total 13s
+[ 77/144] Fraud  s0 CTGAN           util=0.984 MIA-AUC=0.508 TPR@1%=0.015 DCR=0.533 | gen 199s, total 209s
+[ 78/144] Fraud  s0 TVAE            util=0.978 MIA-AUC=0.514 TPR@1%=0.013 DCR=0.521 | gen 55s, total 65s
+[ 79/144] Fraud  s0 DDPM            util=0.995 MIA-AUC=0.533 TPR@1%=0.015 DCR=0.554 | gen 120s, total 130s
+[ 80/144] Fraud  s0 MST (ε=1)       util=0.765 MIA-AUC=0.505 TPR@1%=0.013 DCR=0.560 | gen 75s, total 84s
+[ 81/144] Fraud  s0 k-anon (k=10)   util=0.997 MIA-AUC=0.910 TPR@1%=0.203 DCR=0.989 | gen 1s, total 11s
+[ 82/144] Fraud  s1 Identity        util=1.000 MIA-AUC=0.997 TPR@1%=1.000 DCR=0.997 | gen 0s, total 9s
+[ 83/144] Fraud  s1 Independent     util=0.573 MIA-AUC=0.506 TPR@1%=0.011 DCR=0.486 | gen 0s, total 9s
+[ 84/144] Fraud  s1 GaussianCopula  util=0.929 MIA-AUC=0.510 TPR@1%=0.010 DCR=0.550 | gen 3s, total 11s
+[ 85/144] Fraud  s1 CART            util=0.983 MIA-AUC=0.560 TPR@1%=0.019 DCR=0.553 | gen 2s, total 14s
+[ 86/144] Fraud  s1 CTGAN           util=0.987 MIA-AUC=0.499 TPR@1%=0.012 DCR=0.506 | gen 203s, total 212s
+[ 87/144] Fraud  s1 TVAE            util=0.987 MIA-AUC=0.510 TPR@1%=0.013 DCR=0.508 | gen 57s, total 67s
+[ 88/144] Fraud  s1 DDPM            util=0.995 MIA-AUC=0.526 TPR@1%=0.014 DCR=0.517 | gen 126s, total 136s
+[ 89/144] Fraud  s1 MST (ε=1)       util=0.601 MIA-AUC=0.503 TPR@1%=0.015 DCR=0.518 | gen 90s, total 99s
+[ 90/144] Fraud  s1 k-anon (k=10)   util=1.001 MIA-AUC=0.905 TPR@1%=0.199 DCR=0.987 | gen 1s, total 11s
+[ 91/144] Fraud  s2 Identity        util=1.000 MIA-AUC=0.997 TPR@1%=1.000 DCR=0.997 | gen 0s, total 10s
+[ 92/144] Fraud  s2 Independent     util=0.709 MIA-AUC=0.511 TPR@1%=0.011 DCR=0.513 | gen 0s, total 10s
+[ 93/144] Fraud  s2 GaussianCopula  util=0.962 MIA-AUC=0.510 TPR@1%=0.011 DCR=0.510 | gen 4s, total 15s
+[ 94/144] Fraud  s2 CART            util=0.982 MIA-AUC=0.559 TPR@1%=0.018 DCR=0.547 | gen 3s, total 13s
+[ 95/144] Fraud  s2 CTGAN           util=0.974 MIA-AUC=0.507 TPR@1%=0.014 DCR=0.525 | gen 183s, total 193s
+[ 96/144] Fraud  s2 TVAE            util=0.978 MIA-AUC=0.518 TPR@1%=0.011 DCR=0.509 | gen 53s, total 63s
+[ 97/144] Fraud  s2 DDPM            util=0.980 MIA-AUC=0.542 TPR@1%=0.012 DCR=0.548 | gen 120s, total 130s
+[ 98/144] Fraud  s2 MST (ε=1)       util=0.720 MIA-AUC=0.502 TPR@1%=0.013 DCR=0.488 | gen 77s, total 87s
+[ 99/144] Fraud  s2 k-anon (k=10)   util=0.987 MIA-AUC=0.910 TPR@1%=0.190 DCR=0.987 | gen 1s, total 12s
+[100/144] Pima   s0 Identity        util=1.000 MIA-AUC=1.000 TPR@1%=1.000 DCR=1.000 | gen 0s, total 2s
+[101/144] Pima   s0 Independent     util=0.567 MIA-AUC=0.569 TPR@1%=0.016 DCR=0.518 | gen 0s, total 2s
+[102/144] Pima   s0 GaussianCopula  util=0.974 MIA-AUC=0.493 TPR@1%=0.039 DCR=0.554 | gen 0s, total 3s
+[103/144] Pima   s0 CART            util=0.956 MIA-AUC=0.655 TPR@1%=0.042 DCR=0.648 | gen 0s, total 2s
+[104/144] Pima   s0 CTGAN           util=0.441 MIA-AUC=0.489 TPR@1%=0.020 DCR=0.537 | gen 11s, total 13s
+[105/144] Pima   s0 TVAE            util=0.942 MIA-AUC=0.563 TPR@1%=0.055 DCR=0.524 | gen 3s, total 5s
+[106/144] Pima   s0 DDPM            util=0.965 MIA-AUC=0.694 TPR@1%=0.163 DCR=0.824 | gen 79s, total 81s
+[107/144] Pima   s0 MST (ε=1)       util=0.733 MIA-AUC=0.507 TPR@1%=0.023 DCR=0.515 | gen 12s, total 14s
+[108/144] Pima   s0 k-anon (k=10)   util=0.978 MIA-AUC=0.773 TPR@1%=0.293 DCR=0.879 | gen 0s, total 2s
+[109/144] Pima   s1 Identity        util=1.000 MIA-AUC=1.000 TPR@1%=1.000 DCR=1.000 | gen 0s, total 2s
+[110/144] Pima   s1 Independent     util=0.539 MIA-AUC=0.534 TPR@1%=0.023 DCR=0.524 | gen 0s, total 2s
+[111/144] Pima   s1 GaussianCopula  util=0.896 MIA-AUC=0.508 TPR@1%=0.023 DCR=0.534 | gen 0s, total 3s
+[112/144] Pima   s1 CART            util=0.938 MIA-AUC=0.600 TPR@1%=0.052 DCR=0.596 | gen 0s, total 2s
+[113/144] Pima   s1 CTGAN           util=0.623 MIA-AUC=0.493 TPR@1%=0.013 DCR=0.456 | gen 9s, total 11s
+[114/144] Pima   s1 TVAE            util=0.982 MIA-AUC=0.526 TPR@1%=0.013 DCR=0.489 | gen 3s, total 5s
+[115/144] Pima   s1 DDPM            util=0.992 MIA-AUC=0.716 TPR@1%=0.098 DCR=0.814 | gen 77s, total 79s
+[116/144] Pima   s1 MST (ε=1)       util=0.834 MIA-AUC=0.511 TPR@1%=0.013 DCR=0.417 | gen 12s, total 14s
+[117/144] Pima   s1 k-anon (k=10)   util=0.988 MIA-AUC=0.742 TPR@1%=0.264 DCR=0.831 | gen 0s, total 2s
+[118/144] Pima   s2 Identity        util=1.000 MIA-AUC=1.000 TPR@1%=1.000 DCR=1.000 | gen 0s, total 2s
+[119/144] Pima   s2 Independent     util=0.436 MIA-AUC=0.560 TPR@1%=0.039 DCR=0.524 | gen 0s, total 2s
+[120/144] Pima   s2 GaussianCopula  util=0.800 MIA-AUC=0.539 TPR@1%=0.010 DCR=0.515 | gen 0s, total 2s
+[121/144] Pima   s2 CART            util=0.994 MIA-AUC=0.635 TPR@1%=0.052 DCR=0.658 | gen 0s, total 2s
+[122/144] Pima   s2 CTGAN           util=0.852 MIA-AUC=0.540 TPR@1%=0.016 DCR=0.560 | gen 9s, total 11s
+[123/144] Pima   s2 TVAE            util=0.958 MIA-AUC=0.557 TPR@1%=0.026 DCR=0.528 | gen 3s, total 5s
+[124/144] Pima   s2 DDPM            util=0.962 MIA-AUC=0.679 TPR@1%=0.140 DCR=0.779 | gen 77s, total 79s
+[125/144] Pima   s2 MST (ε=1)       util=0.867 MIA-AUC=0.545 TPR@1%=0.036 DCR=0.625 | gen 9s, total 11s
+[126/144] Pima   s2 k-anon (k=10)   util=1.005 MIA-AUC=0.729 TPR@1%=0.293 DCR=0.853 | gen 0s, total 2s
+[127/144] Pima   s3 Identity        util=1.000 MIA-AUC=1.000 TPR@1%=1.000 DCR=1.000 | gen 0s, total 2s
+[128/144] Pima   s3 Independent     util=0.821 MIA-AUC=0.568 TPR@1%=0.023 DCR=0.537 | gen 0s, total 2s
+[129/144] Pima   s3 GaussianCopula  util=0.801 MIA-AUC=0.533 TPR@1%=0.016 DCR=0.521 | gen 0s, total 2s
+[130/144] Pima   s3 CART            util=0.965 MIA-AUC=0.640 TPR@1%=0.052 DCR=0.736 | gen 0s, total 2s
+[131/144] Pima   s3 CTGAN           util=0.695 MIA-AUC=0.504 TPR@1%=0.029 DCR=0.531 | gen 9s, total 11s
+[132/144] Pima   s3 TVAE            util=0.989 MIA-AUC=0.545 TPR@1%=0.033 DCR=0.580 | gen 3s, total 5s
+[133/144] Pima   s3 DDPM            util=1.001 MIA-AUC=0.716 TPR@1%=0.166 DCR=0.853 | gen 79s, total 81s
+[134/144] Pima   s3 MST (ε=1)       util=0.838 MIA-AUC=0.511 TPR@1%=0.007 DCR=0.427 | gen 15s, total 17s
+[135/144] Pima   s3 k-anon (k=10)   util=0.981 MIA-AUC=0.755 TPR@1%=0.166 DCR=0.883 | gen 0s, total 3s
+[136/144] Pima   s4 Identity        util=1.000 MIA-AUC=1.000 TPR@1%=1.000 DCR=1.000 | gen 0s, total 2s
+[137/144] Pima   s4 Independent     util=0.862 MIA-AUC=0.534 TPR@1%=0.020 DCR=0.498 | gen 0s, total 2s
+[138/144] Pima   s4 GaussianCopula  util=0.942 MIA-AUC=0.527 TPR@1%=0.010 DCR=0.511 | gen 0s, total 3s
+[139/144] Pima   s4 CART            util=1.032 MIA-AUC=0.614 TPR@1%=0.062 DCR=0.674 | gen 0s, total 2s
+[140/144] Pima   s4 CTGAN           util=0.731 MIA-AUC=0.527 TPR@1%=0.020 DCR=0.469 | gen 10s, total 12s
+[141/144] Pima   s4 TVAE            util=0.980 MIA-AUC=0.527 TPR@1%=0.020 DCR=0.472 | gen 3s, total 5s
+[142/144] Pima   s4 DDPM            util=1.005 MIA-AUC=0.754 TPR@1%=0.150 DCR=0.850 | gen 82s, total 84s
+[143/144] Pima   s4 MST (ε=1)       util=0.681 MIA-AUC=0.515 TPR@1%=0.023 DCR=0.450 | gen 10s, total 12s
+[144/144] Pima   s4 k-anon (k=10)   util=0.989 MIA-AUC=0.785 TPR@1%=0.303 DCR=0.857 | gen 0s, total 2s
+DONE 84.42382222016653 min

@@ -1,0 +1,27 @@
+COMPAS 0 Identity auc 0.798 -> one-sided 1.000, symmetric 1.000
+COMPAS 0 Independent auc 0.513 -> one-sided 0.618, symmetric 0.522
+COMPAS 0 GaussianCopula auc 0.508 -> one-sided 0.573, symmetric 0.571
+COMPAS 0 CART auc 0.604 -> one-sided 0.743, symmetric 0.599
+COMPAS 1 Identity auc 0.801 -> one-sided 1.000, symmetric 1.000
+COMPAS 1 Independent auc 0.498 -> one-sided 0.612, symmetric 0.508
+COMPAS 1 GaussianCopula auc 0.508 -> one-sided 0.547, symmetric 0.570
+COMPAS 1 CART auc 0.611 -> one-sided 0.753, symmetric 0.601
+COMPAS 2 Identity auc 0.796 -> one-sided 1.000, symmetric 1.000
+COMPAS 2 Independent auc 0.517 -> one-sided 0.616, symmetric 0.508
+COMPAS 2 GaussianCopula auc 0.508 -> one-sided 0.577, symmetric 0.553
+COMPAS 2 CART auc 0.602 -> one-sided 0.742, symmetric 0.586
+                        dup_share  auc_full  auc_oneside  auc_sym  tpr_full  tpr_oneside  tpr_sym  n_mem_sym  n_non_sym
+dataset generator                                                                                                      
+Adult   CART                0.050     0.592        0.600    0.594     0.033        0.069    0.050   4555.333   4748.333
+        CTGAN               0.050     0.510        0.522    0.517     0.011        0.016    0.012   4555.333   4748.333
+        DDPM                0.050     0.512        0.524    0.519     0.013        0.015    0.014   4555.333   4748.333
+        GaussianCopula      0.050     0.506        0.517    0.517     0.012        0.012    0.013   4555.333   4748.333
+        Identity            0.050     0.975        1.000    1.000     0.200        1.000    1.000   4555.333   4748.333
+        Independent         0.050     0.506        0.519    0.516     0.011        0.014    0.011   4555.333   4748.333
+        MST (ε=1)           0.050     0.505        0.518    0.510     0.012        0.016    0.011   4555.333   4748.333
+        TVAE                0.050     0.514        0.528    0.510     0.012        0.021    0.011   4555.333   4748.333
+        k-anon (k=10)       0.050     0.738        0.762    0.742     0.082        0.357    0.323   4555.333   4748.333
+COMPAS  CART                0.402     0.606        0.746    0.595     0.021        0.060    0.034   1174.333   1476.333
+        GaussianCopula      0.402     0.508        0.566    0.565     0.015        0.010    0.016   1174.333   1476.333
+        Identity            0.402     0.799        1.000    1.000     0.025        1.000    1.000   1174.333   1476.333
+        Independent         0.402     0.509        0.615    0.513     0.013        0.019    0.014   1174.333   1476.333

@@ -1,0 +1,21 @@
+phase1 {"runs": 112, "rho": 0.58, "ci_run_bootstrap": [0.397, 0.705], "ci_mechanism_cluster": [0.152, 0.707], "ci_dataset_cluster": [0.501, 0.716], "ci_crossed": [0.066, 0.771], "ci_crossed_with_seed_resampling": [0.056, 0.786]}
+  drop dataset: {'Adult': np.float64(0.53), 'Fraud': np.float64(0.6), 'German': np.float64(0.59), 'Pima': np.float64(0.61)} 
+  drop mechanism: {'CART': np.float64(0.46), 'CTGAN': np.float64(0.58), 'DDPM': np.float64(0.5), 'GaussianCopula': np.float64(0.6), 'Independent': np.float64(0.64), 'MST (ε=1)': np.float64(0.53), 'TVAE': np.float64(0.64)} 
+  drop one dataset and one mechanism: 0.41 to 0.68
+heldout {"runs": 96, "rho": 0.575, "ci_run_bootstrap": [0.379, 0.692], "ci_mechanism_cluster": [0.035, 0.752], "ci_dataset_cluster": [0.517, 0.619], "ci_crossed": [-0.007, 0.772], "ci_crossed_with_seed_resampling": [-0.02, 0.783]}
+  drop dataset: {'Bank': np.float64(0.57), 'COMPAS': np.float64(0.56), 'Credit': np.float64(0.57), 'Diabetes130': np.float64(0.6)} 
+  drop mechanism: {'AR-Transformer': np.float64(0.43), 'CART': np.float64(0.44), 'CTGAN': np.float64(0.59), 'DDPM': np.float64(0.58), 'GaussianCopula': np.float64(0.6), 'Independent': np.float64(0.63), 'MST (ε=1)': np.float64(0.58), 'TVAE': np.float64(0.68)} 
+  drop one dataset and one mechanism: 0.39 to 0.71
+phase dropped_dataset  n_significant                                          significant
+    I            none              6 Independent, GaussianCopula, CART, CTGAN, TVAE, DDPM
+    I           Adult              5        Independent, GaussianCopula, CART, TVAE, DDPM
+    I           Fraud              6 Independent, GaussianCopula, CART, CTGAN, TVAE, DDPM
+    I          German              4                        Independent, CART, TVAE, DDPM
+    I            Pima              6 Independent, GaussianCopula, CART, CTGAN, TVAE, DDPM
+   II            none              3                           CART, DDPM, AR-Transformer
+   II            Bank              3                           CART, DDPM, AR-Transformer
+   II          COMPAS              3                           CART, DDPM, AR-Transformer
+   II          Credit              2                                 CART, AR-Transformer
+   II     Diabetes130              3                           CART, DDPM, AR-Transformer
+C5 phase1 {"rho": 0.5407185541969591, "ci_run": [0.34868978945695905, 0.6830022003287438], "ci_crossed": [-0.07733114910209954, 0.838751348561177], "drop_dataset": {"Adult": 0.62, "Fraud": 0.48, "German": 0.64, "Pima": 0.42}, "drop_mech": {"CART": 0.29, "CTGAN": 0.58, "DDPM": 0.59, "GaussianCopula": 0.56, "Independent": 0.57, "MST (\u03b5=1)": 0.56, "TVAE": 0.57}}
+C5 heldout {"rho": 0.6506521739130435, "ci_run": [0.4556567105751851, 0.768239290996254], "ci_crossed": [0.10573679849804304, 0.8481324009599717], "drop_dataset": {"Bank": 0.68, "COMPAS": 0.6, "Credit": 0.62, "Diabetes130": 0.7}, "drop_mech": {"AR-Transformer": 0.49, "CART": 0.49, "CTGAN": 0.7, "DDPM": 0.7, "GaussianCopula": 0.71, "Independent": 0.68, "MST (\u03b5=1)": 0.66, "TVAE": 0.72}}

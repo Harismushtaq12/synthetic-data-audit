@@ -1,0 +1,98 @@
+{
+ "single": [
+  {
+   "generator": "CART",
+   "dataset": "Adult",
+   "runs": 12.0,
+   "rej05": 0.0,
+   "above_p95": 0.0,
+   "mean_auc_minus_null": -0.001487443816666642
+  },
+  {
+   "generator": "CART",
+   "dataset": "Fraud",
+   "runs": 12.0,
+   "rej05": 0.08333333333333333,
+   "above_p95": 0.08333333333333333,
+   "mean_auc_minus_null": 0.00267956892708332
+  },
+  {
+   "generator": "CART",
+   "dataset": "German",
+   "runs": 20.0,
+   "rej05": 0.0,
+   "above_p95": 0.0,
+   "mean_auc_minus_null": 0.003322110937499995
+  },
+  {
+   "generator": "CART",
+   "dataset": "Pima",
+   "runs": 20.0,
+   "rej05": 0.0,
+   "above_p95": 0.0,
+   "mean_auc_minus_null": -0.0008733525024138295
+  },
+  {
+   "generator": "GaussianCopula",
+   "dataset": "Adult",
+   "runs": 12.0,
+   "rej05": 0.0,
+   "above_p95": 0.0,
+   "mean_auc_minus_null": -0.000750872153333341
+  },
+  {
+   "generator": "GaussianCopula",
+   "dataset": "Fraud",
+   "runs": 12.0,
+   "rej05": 0.08333333333333333,
+   "above_p95": 0.08333333333333333,
+   "mean_auc_minus_null": 0.0007625384895833346
+  },
+  {
+   "generator": "GaussianCopula",
+   "dataset": "German",
+   "runs": 20.0,
+   "rej05": 0.2,
+   "above_p95": 0.2,
+   "mean_auc_minus_null": 0.002984917187499994
+  },
+  {
+   "generator": "GaussianCopula",
+   "dataset": "Pima",
+   "runs": 20.0,
+   "rej05": 0.0,
+   "above_p95": 0.0,
+   "mean_auc_minus_null": -0.007133060828231582
+  }
+ ],
+ "total": [
+  {
+   "generator": "CART",
+   "runs": 64.0,
+   "rej05": 0.015625
+  },
+  {
+   "generator": "GaussianCopula",
+   "runs": 64.0,
+   "rej05": 0.078125
+  }
+ ],
+ "pipeline": {
+  "CART": {
+   "t_pipeline_rej05": 0.03625,
+   "t_pipeline_rej01": 0.00675,
+   "perm_normal_pipeline_rej05": 0.04125,
+   "perm_normal_pipeline_rej01": 0.004
+  },
+  "GaussianCopula": {
+   "t_pipeline_rej05": 0.006,
+   "t_pipeline_rej01": 0.00075,
+   "perm_normal_pipeline_rej05": 0.02625,
+   "perm_normal_pipeline_rej01": 0.0045
+  }
+ },
+ "n_runs": {
+  "CART": 64,
+  "GaussianCopula": 64
+ }
+}

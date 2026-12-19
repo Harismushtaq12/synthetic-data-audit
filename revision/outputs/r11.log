@@ -1,0 +1,10 @@
+generators found: ['CART', 'CTGAN', 'DDPM', 'GaussianCopula', 'Identity', 'Independent', 'MST (ε=1)', 'TVAE', 'k-anon (k=10)']
+Part A {'B': 2000, 'M': 7, 'single_test_rejection_rate_at_0.05': 0.03992857142857143, 'single_test_rejection_rate_at_0.01': 0.006714285714285714, 'fwer_holm_at_0.05': 0.0345, 'se_of_single_rate': 0.0016547395265946346}
+         generator dataset  n_seeds  obs_mean_auc  null_mean  null_p95   p_perm   p_holm
+4             CART  Fisher        0           NaN        NaN       NaN  0.00000  0.00000
+9            CTGAN  Fisher        0           NaN        NaN       NaN  0.13053  0.26106
+14            DDPM  Fisher        0           NaN        NaN       NaN  0.00000  0.00000
+19  GaussianCopula  Fisher        0           NaN        NaN       NaN  0.01146  0.03438
+24     Independent  Fisher        0           NaN        NaN       NaN  0.00000  0.00001
+29       MST (ε=1)  Fisher        0           NaN        NaN       NaN  0.77984  0.77984
+34            TVAE  Fisher        0           NaN        NaN       NaN  0.00000  0.00000

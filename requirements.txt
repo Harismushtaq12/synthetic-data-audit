@@ -8,7 +8,7 @@ sdv==2.2.0
 ctgan==0.13.0
 smartnoise-synth==1.0.8
 anonymeter==1.1.0
-codecarbon>=3.0
+codecarbon==3.3.3
 jax>=0.4
 matplotlib>=3.8
 seaborn>=0.13

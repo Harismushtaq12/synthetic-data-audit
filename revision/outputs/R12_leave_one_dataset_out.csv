@@ -1,0 +1,11 @@
+phase,dropped_dataset,n_significant,significant
+I,none,6,"Independent, GaussianCopula, CART, CTGAN, TVAE, DDPM"
+I,Adult,5,"Independent, GaussianCopula, CART, TVAE, DDPM"
+I,Fraud,6,"Independent, GaussianCopula, CART, CTGAN, TVAE, DDPM"
+I,German,4,"Independent, CART, TVAE, DDPM"
+I,Pima,6,"Independent, GaussianCopula, CART, CTGAN, TVAE, DDPM"
+II,none,3,"CART, DDPM, AR-Transformer"
+II,Bank,3,"CART, DDPM, AR-Transformer"
+II,COMPAS,3,"CART, DDPM, AR-Transformer"
+II,Credit,2,"CART, AR-Transformer"
+II,Diabetes130,3,"CART, DDPM, AR-Transformer"
