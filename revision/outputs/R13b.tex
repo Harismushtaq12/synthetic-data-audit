@@ -1,0 +1,11 @@
+\begin{table}[t]\centering\small
+\caption{Threshold rules for $\tpr$ and realised false-positive rate (FPR), Phase~I re-run, mean over mechanisms, attacks and seeds. Split: threshold set on half of the non-members, FPR measured on the other half.}\label{tab:thresholds}
+\begin{tabular}{lrrrrrrr}\toprule
+Dataset & Interp.\ & Random.\ & Strict & Split TPR & Split FPR & 95\% CI & Strict lower\\\midrule
+Adult & 0.016 & 0.016 & 0.010 & 0.017 & 0.0103 & [0.0068, 0.0152] & 17\%\\
+Fraud & 0.020 & 0.020 & 0.020 & 0.021 & 0.0105 & [0.0065, 0.0160] & 0\%\\
+German & 0.043 & 0.043 & 0.038 & 0.047 & 0.0148 & [0.0031, 0.0432] & 28\%\\
+Pima & 0.035 & 0.035 & 0.030 & 0.035 & 0.0130 & [0.0016, 0.0461] & 35\%\\
+\bottomrule\end{tabular}
+\par\smallskip{\footnotesize Interp.: linear interpolation of the ROC curve (the code). Random.: randomised order-statistic rule (Eq.~3). Strict: lowest threshold with FPR $\le1\%$. CI: Clopper--Pearson interval for one evaluation half. Strict lower: share of attack scores where the strict rule is more than $0.005$ below the randomised rule.}
+\end{table}

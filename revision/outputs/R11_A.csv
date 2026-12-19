@@ -1,0 +1,7 @@
+,0
+B,2000.0
+M,7.0
+single_test_rejection_rate_at_0.05,0.03992857142857143
+single_test_rejection_rate_at_0.01,0.006714285714285714
+fwer_holm_at_0.05,0.0345
+se_of_single_rate,0.0016547395265946346
